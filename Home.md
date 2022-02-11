@@ -8,7 +8,7 @@ The mod is split into sub-modules, which each have their own function:
 * [Float Menu Module](https://github.com/legodude17/VanillaUIExpanded/wiki/Float-Menu-Module)
 * [Main Button Module](https://github.com/legodude17/VanillaUIExpanded/wiki/Main-Button-Module)
 * Messages Page Module: Adds a search bar to the messages page.
-* Debug Action Module
+* [Debug Action Module](https://github.com/legodude17/VanillaUIExpanded/wiki/Debug-Action-Module)
 * History Tab Module: Adds a new tab to the History tab, "Wealth List", which lists all the things contributing to your wealth in the colony.
 * Overlays Module
 * Mod Compat Module: Handles mod compatibility patches. Current mods patched:
