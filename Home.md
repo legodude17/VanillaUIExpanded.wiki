@@ -11,4 +11,7 @@ The mod is split into sub-modules, which each have their own section:
 * Debug Action Module
 * History Tab Module
 * Overlays Module
+* Mod Compat Module
+* Play Settings Module
+* Trade Menu Module
 * Misc Module
