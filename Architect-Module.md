@@ -6,7 +6,7 @@ The architect module has a settings page, which looks like this:
 
 ![The Architect Settings Page](https://raw.githubusercontent.com/legodude17/VanillaUIExpanded/main/Examples/Images/ArchitectSettings.png)
 
-1. This button opens the [Architect Configuration Dialog](). If you are not currently in-game, then this button will not show. Also, if you are currently in the "Vanilla" configuration (explained below), then it will also not show. You will need to create a new configuration and activate it to show this button.
+1. This button opens the [Architect Configuration Dialog](https://github.com/legodude17/VanillaUIExpanded/wiki/Architect-Configuration-Dialog). If you are not currently in-game, then this button will not show. Also, if you are currently in the "Vanilla" configuration (explained below), then it will also not show. You will need to create a new configuration and activate it to show this button.
 2. These settings determines how groups of options in the architect menu are displayed. You can see an example illustrating this below them.
 3. This checkbox determines how the groups function. Specifically, does a left click open a menu to choose from them, or does it select the subitem that the mouse is currently on.
 4. These are a list of saved configurations for the architect menu. Each has several options show in it's list.
