@@ -8,5 +8,7 @@ The mod is split into sub-modules, which each have their own section:
 * [Float Menu Module](https://github.com/legodude17/VanillaUIExpanded/wiki/Float-Menu-Module)
 * [Main Button Module](https://github.com/legodude17/VanillaUIExpanded/wiki/Main-Button-Module)
 * Messages Page Module
+* Debug Action Module
+* History Tab Module
 * Overlays Module
 * Misc Module
