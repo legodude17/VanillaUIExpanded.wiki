@@ -4,7 +4,7 @@
 Welcome to the wiki for Vanilla UI Expanded! These pages should tell you everything you need to know about the mod and how to use it.
 
 The mod is split into sub-modules, which each have their own section:
-* Architect Module
+* [Architect Module](https://github.com/legodude17/VanillaUIExpanded/wiki/Architect-Module)
 * Float Menu Module
 * Main Button Module
 * Messages Page Module
